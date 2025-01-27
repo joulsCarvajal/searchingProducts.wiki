@@ -65,6 +65,10 @@ Las pruebas realizadas en Firebase para el APK de la aplicación SearchingProduc
 ![web-build_20250127_29ln_redfin-30-en_US-portrait_artifacts_3](https://github.com/user-attachments/assets/2ded8de3-2ed2-4c19-8033-bd962ef08609)
 ![web-build_20250127_29ln_redfin-30-en_US-portrait_artifacts_1](https://github.com/user-attachments/assets/67405da1-b64e-4d98-85ea-56d2c3a9e25f)
 
+## Video pruebas Prueba Robo, Pixel 5, nivel de API 30
+
+[Link del video](https://youtu.be/9Yx8hn6ZRd8)
+
 ### Mantenimiento
 
 Para mantener las pruebas:
